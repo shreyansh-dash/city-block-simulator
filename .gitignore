@@ -1,0 +1,16 @@
+# Godot-specific
+.import/
+.export/
+.export_presets.cfg
+
+# Editor caches
+*.tmp
+*.temp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+bin/
